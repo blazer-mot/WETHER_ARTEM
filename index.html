@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Погода</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="app">
+        <div class="left-column">
+            <h1>Погода сейчас</h1>
+            <form id="weatherForm">
+              <input type="text" id="latitude" placeholder="Широта" required />
+              <input type="text" id="longitude" placeholder="Долгота" required />
+              <button type="submit">Показать погоду</button>
+            </form>
+        <div id="weatherResult"></div>
+      </div>
+  
+      <div class="cities">
+        <button data-lat="53.9" data-lon="27.5667">Минск</button>
+        <button data-lat="52.4345" data-lon="30.9754">Гомель</button>
+        <button data-lat="55.1904" data-lon="30.2049">Витебск</button>
+        <button data-lat="52.0976" data-lon="23.7341">Брест</button>
+        <button data-lat="53.6834" data-lon="23.8336">Гродно</button>
+        <button data-lat="55.7558" data-lon="37.6173">Москва</button>
+        <button data-lat="59.9343" data-lon="30.3351">Санкт-Петербург</button>
+        <button data-lat="56.8389" data-lon="60.6057">Екатеринбург</button>
+        <button data-lat="55.0302" data-lon="82.9204">Новосибирск</button>
+        <button data-lat="43.1155" data-lon="131.8855">Владивосток</button>
+      </div>
+    </div>
+  </body>
+  
+    <div id="weatherResult"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
